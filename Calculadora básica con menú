@@ -1,0 +1,46 @@
+/*
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Main.java to edit this template
+ */
+package calculadora.basica.con.menu;
+
+import java.util.Scanner;
+
+/**
+ *
+ * @author enriq
+ */
+public class CalculadoraBasicaConMenu {
+
+    /**
+     * @param args the command line arguments
+     */
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        char continuar;
+        do {
+            System.out.print("Num 1: "); double n1 = sc.nextDouble();
+            System.out.print("Num 2: "); double n2 = sc.nextDouble();
+            System.out.println("Operación: 1.Suma 2.Resta 3.Mult 4.Div");
+            int op = sc.nextInt();
+            
+            switch(op) {
+                case 1 -> System.out.println("Resultado: " + (n1+n2));
+                case 2 -> System.out.println("Resultado: " + (n1-n2));
+                case 3 -> System.out.println("Resultado: " + (n1*n2));
+                case 4 -> System.out.println("Resultado: " + (n2 != 0 ? n1/n2 : "Error div/0"));
+            }
+            System.out.print("¿Deseas continuar? (s/n): ");
+            continuar = sc.next().toLowerCase().charAt(0);
+        } while (continuar == 's');
+    }
+}
+    
+run:
+Num 1: 4
+Num 2: 3
+Operaci�n: 1.Suma 2.Resta 3.Mult 4.Div
+4
+Resultado: 1.3333333333333333
+�Deseas continuar? (s/n): no
+BUILD SUCCESSFUL (total time: 19 seconds)
